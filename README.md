@@ -1,0 +1,1 @@
+# Numpy-biln-ishlash-
